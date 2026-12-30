@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (practice vector T08),1,1,PASS,reference-model-validation.log: T08; RTL testbench case T08
+T02,Missing input (MISSING_A; input_a blank/Z),x,x,PASS,reference-model-validation.log: MISSING_A; RTL testbench case MISSING_A
+T03,Constraint violation (INVALID_RESET; reset=X),x,x,PASS,reference-model-validation.log: INVALID_RESET; RTL testbench case INVALID_RESET

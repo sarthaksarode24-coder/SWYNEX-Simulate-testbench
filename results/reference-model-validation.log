@@ -1,0 +1,24 @@
+REFERENCE-MODEL VALIDATION LOG
+Model: Y = (~reset) & enable & input_a & input_b
+Note: This is a Python 4-state reference-model check, not an HDL simulator run.
+case_id,reset,enable,input_a,input_b,expected,observed,status
+T01,0,0,0,0,0,0,PASS
+T02,0,0,0,1,0,0,PASS
+T03,0,0,1,0,0,0,PASS
+T04,0,0,1,1,0,0,PASS
+T05,0,1,0,0,0,0,PASS
+T06,0,1,0,1,0,0,PASS
+T07,0,1,1,0,0,0,PASS
+T08,0,1,1,1,1,1,PASS
+T09,1,0,0,0,0,0,PASS
+T10,1,0,0,1,0,0,PASS
+T11,1,0,1,0,0,0,PASS
+T12,1,0,1,1,0,0,PASS
+T13,1,1,0,0,0,0,PASS
+T14,1,1,0,1,0,0,PASS
+T15,1,1,1,0,0,0,PASS
+T16,1,1,1,1,0,0,PASS
+MISSING_A,0,1,z,1,x,x,PASS
+INVALID_RESET,x,1,1,1,x,x,PASS
+SUMMARY,total=18,passed=18,failed=0
+OVERALL,PASS

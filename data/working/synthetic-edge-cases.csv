@@ -1,0 +1,3 @@
+case_id,reset,enable,input_a,input_b,expected_output,notes
+MISSING_A,0,1,,1,x,Synthetic missing-input case: input_a is intentionally blank; testbench maps blank to 1'bz.
+INVALID_RESET,x,1,1,1,x,"Synthetic constraint-violation case: reset is X, outside the documented binary 0/1 input constraint."

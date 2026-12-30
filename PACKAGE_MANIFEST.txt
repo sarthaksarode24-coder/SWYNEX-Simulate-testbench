@@ -1,0 +1,24 @@
+TASK 03 PACKAGE MANIFEST
+========================
+
+Required Verilog files:
+- rtl/digital_controller.v
+- tb/tb_digital_controller.v
+
+Inputs:
+- data/original/practice-data.csv (unchanged supplied input)
+- data/original/data-dictionary.csv (unchanged supplied dictionary)
+- data/original/validation-template-original.csv (unchanged supplied template)
+- data/working/practice-data-working-copy.csv
+- data/working/synthetic-edge-cases.csv
+- data/working/validation-template-completed.csv
+
+Evidence:
+- results/reference-model-validation.csv
+- results/reference-model-validation.log
+- results/reference-model-evidence.png
+
+IMPORTANT:
+The reference-model evidence is from a Python 4-state logic checker, not an HDL simulator.
+Run tb/tb_digital_controller.v in Vivado or another HDL simulator and add actual
+waveform/console screenshots before final submission if required.

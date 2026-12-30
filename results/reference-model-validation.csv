@@ -1,0 +1,19 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,pass_fail,evidence
+T01,0,0,0,0,0,0,PASS,reference-model check of supplied practice vector
+T02,0,0,0,1,0,0,PASS,reference-model check of supplied practice vector
+T03,0,0,1,0,0,0,PASS,reference-model check of supplied practice vector
+T04,0,0,1,1,0,0,PASS,reference-model check of supplied practice vector
+T05,0,1,0,0,0,0,PASS,reference-model check of supplied practice vector
+T06,0,1,0,1,0,0,PASS,reference-model check of supplied practice vector
+T07,0,1,1,0,0,0,PASS,reference-model check of supplied practice vector
+T08,0,1,1,1,1,1,PASS,reference-model check of supplied practice vector
+T09,1,0,0,0,0,0,PASS,reference-model check of supplied practice vector
+T10,1,0,0,1,0,0,PASS,reference-model check of supplied practice vector
+T11,1,0,1,0,0,0,PASS,reference-model check of supplied practice vector
+T12,1,0,1,1,0,0,PASS,reference-model check of supplied practice vector
+T13,1,1,0,0,0,0,PASS,reference-model check of supplied practice vector
+T14,1,1,0,1,0,0,PASS,reference-model check of supplied practice vector
+T15,1,1,1,0,0,0,PASS,reference-model check of supplied practice vector
+T16,1,1,1,1,0,0,PASS,reference-model check of supplied practice vector
+MISSING_A,0,1,z,1,x,x,PASS,Synthetic missing-input case: input_a is intentionally blank; testbench maps blank to 1'bz.
+INVALID_RESET,x,1,1,1,x,x,PASS,"Synthetic constraint-violation case: reset is X, outside the documented binary 0/1 input constraint."
